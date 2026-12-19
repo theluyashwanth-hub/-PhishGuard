@@ -1,0 +1,9 @@
+{
+ "manifest_version":3,"name":"PhishGuard","version":"1.1.0",
+ "description":"Local phishing checks and sensitive field protection.",
+ "permissions":["storage","activeTab","webNavigation"],
+ "host_permissions":["http://127.0.0.1:18764/*"],
+ "background":{"service_worker":"worker.js"},
+ "action":{"default_popup":"popup.html","default_title":"PhishGuard"},
+ "content_scripts":[{"matches":["http://*/*","https://*/*"],"js":["guard.js"],"run_at":"document_start","all_frames":true}]
+}

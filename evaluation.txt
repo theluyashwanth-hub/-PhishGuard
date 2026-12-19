@@ -1,0 +1,16 @@
+English 0 {'page': 0.9467, 'url': 0.0767}
+English 1 {'page': 0.9891, 'url': 0.0234}
+English 2 {'page': 0.9951, 'url': 0.0359}
+English 3 {'page': 0.9951, 'url': 0.9081}
+English 4 {'precision': np.float64(1.0), 'recall': np.float64(1.0), 'f1': np.float64(1.0), 'fpr': np.float64(0.0)}
+Hindi 0 {'page': 0.0107, 'url': 0.0767}
+Hindi 1 {'page': 0.1163, 'url': 0.0234}
+Hindi 2 {'page': 0.0013, 'url': 0.0359}
+Hindi 3 {'page': 0.0013, 'url': 0.9081}
+Hindi 4 {'precision': np.float64(1.0), 'recall': np.float64(1.0), 'f1': np.float64(1.0), 'fpr': np.float64(0.0)}
+Telugu 0 {'page': 0.923, 'url': 0.0767}
+Telugu 1 {'page': 0.9634, 'url': 0.0234}
+Telugu 2 {'page': 0.9006, 'url': 0.0359}
+Telugu 3 {'page': 0.9006, 'url': 0.9081}
+Telugu 4 {'precision': np.float64(1.0), 'recall': np.float64(1.0), 'f1': np.float64(1.0), 'fpr': np.float64(0.0)}
+Mean inference ms 70.54239999464092 Process RSS MiB 571.6953125

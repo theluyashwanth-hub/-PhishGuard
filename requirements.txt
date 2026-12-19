@@ -1,0 +1,12 @@
+fastapi>=0.110
+uvicorn
+torch>=2.5
+transformers==4.46.2
+safetensors
+scikit-learn
+pandas
+beautifulsoup4
+tldextract>=5.3
+psutil
+pytest
+playwright

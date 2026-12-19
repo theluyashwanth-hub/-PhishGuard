@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Temporary files
+tmp/
+*.log
+*.zip
+.env
+
+# Large AI model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Original third-party repository
+phishlang/
+
+# Training datasets
+*.csv
+train.json
+test.json
+validation.json
+
+# Exclude unrelated documents
+output/pdf/*
+!output/pdf/PhishGuard-*.pdf
